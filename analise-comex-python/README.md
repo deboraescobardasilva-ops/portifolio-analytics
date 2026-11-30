@@ -1,13 +1,12 @@
-Análise de Vendas com Python
+📦 Análise de Exportações Brasileiras - COMEX 2026
+Objetivo
 
-Projeto desenvolvido com Python para análise exploratória de dados e visualização de indicadores.
+Desenvolver uma análise exploratória dos dados de exportação brasileira utilizando Python, integrando diferentes bases de referência para identificar os produtos, países, estados e portos com maior volume exportado.
 
-Ferramentas:
+🛠 Tecnologias utilizadas
 Python
-Numpy
 Pandas
+NumPy
 Matplotlib
 Seaborn
-
-Objetivo
-Analisar dados de exportação e gerar insights para tomada de decisão.
+Unidecode
